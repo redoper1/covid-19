@@ -1,0 +1,149 @@
+# Dependabot update policy: group compatible updates; major updates remain separate.
+# Security-only: keep routine version updates disabled for this project.
+version: 2
+updates:
+  - package-ecosystem: "docker"
+    directories:
+      - "/algeria"
+      - "/austria"
+      - "/azerbaijan"
+      - "/bahrain"
+      - "/belgium"
+      - "/brazil"
+      - "/bulgaria"
+      - "/canada"
+      - "/chile"
+      - "/china"
+      - "/covid-check"
+      - "/croatia"
+      - "/czechia"
+      - "/denmark"
+      - "/estonia"
+      - "/finland"
+      - "/france"
+      - "/germany"
+      - "/honduras"
+      - "/hungary"
+      - "/india"
+      - "/iran"
+      - "/italy"
+      - "/japan"
+      - "/kosovo"
+      - "/la"
+      - "/latvia"
+      - "/lithuania"
+      - "/luxembourg"
+      - "/malaysia"
+      - "/mexico"
+      - "/netherlands"
+      - "/nigeria"
+      - "/norway"
+      - "/pakistan"
+      - "/palestine"
+      - "/palestine-legacy"
+      - "/philippines"
+      - "/poland"
+      - "/portugal"
+      - "/romania"
+      - "/russia"
+      - "/saudi arabia"
+      - "/serbia"
+      - "/singapore"
+      - "/slovakia"
+      - "/slovenia"
+      - "/south korea"
+      - "/spain"
+      - "/sweden"
+      - "/switzerland"
+      - "/turkey"
+      - "/uk"
+      - "/usa"
+      - "/vietnam"
+      - "/world"
+      - "/worldometer"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    rebase-strategy: "auto"
+    groups:
+      minor-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "npm"
+    directories:
+      - "/algeria"
+      - "/austria"
+      - "/azerbaijan"
+      - "/bahrain"
+      - "/belgium"
+      - "/brazil"
+      - "/bulgaria"
+      - "/canada"
+      - "/chile"
+      - "/china"
+      - "/covid-check"
+      - "/croatia"
+      - "/czechia"
+      - "/denmark"
+      - "/estonia"
+      - "/finland"
+      - "/france"
+      - "/germany"
+      - "/honduras"
+      - "/hungary"
+      - "/india"
+      - "/iran"
+      - "/italy"
+      - "/japan"
+      - "/kosovo"
+      - "/la"
+      - "/latvia"
+      - "/lithuania"
+      - "/luxembourg"
+      - "/malaysia"
+      - "/mexico"
+      - "/netherlands"
+      - "/nigeria"
+      - "/norway"
+      - "/pakistan"
+      - "/palestine"
+      - "/palestine-legacy"
+      - "/philippines"
+      - "/poland"
+      - "/portugal"
+      - "/romania"
+      - "/russia"
+      - "/saudi arabia"
+      - "/serbia"
+      - "/singapore"
+      - "/slovakia"
+      - "/slovenia"
+      - "/south korea"
+      - "/spain"
+      - "/sweden"
+      - "/switzerland"
+      - "/turkey"
+      - "/uk"
+      - "/usa"
+      - "/vietnam"
+      - "/world"
+      - "/worldometer"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    rebase-strategy: "auto"
+    groups:
+      minor-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
